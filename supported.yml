@@ -1,0 +1,63 @@
+datasources:
+  - model_name: app_group
+    oas_endpoint: /apps/nats.eda.nokia.com
+    oas_schema: AppGroup
+  - model_name: resource_list
+    oas_endpoint: /apps/nats.eda.nokia.com/v1
+    oas_schema: ResourceList
+  - model_name: cluster_export_list
+    oas_endpoint: /apps/nats.eda.nokia.com/v1/clusterexports
+    oas_schema: com.nokia.eda.nats.v1.ClusterExportList
+  - model_name: cluster_export
+    oas_endpoint: /apps/nats.eda.nokia.com/v1/clusterexports/{name}
+    oas_schema: com.nokia.eda.nats.v1.ClusterExport
+  - model_name: cluster_publisher_list
+    oas_endpoint: /apps/nats.eda.nokia.com/v1/clusterpublishers
+    oas_schema: com.nokia.eda.nats.v1.ClusterPublisherList
+  - model_name: cluster_publisher
+    oas_endpoint: /apps/nats.eda.nokia.com/v1/clusterpublishers/{name}
+    oas_schema: com.nokia.eda.nats.v1.ClusterPublisher
+  - model_name: export_list
+    oas_endpoint: /apps/nats.eda.nokia.com/v1/namespaces/{namespace}/exports
+    oas_schema: com.nokia.eda.nats.v1.ExportList
+  - model_name: export
+    oas_endpoint: /apps/nats.eda.nokia.com/v1/namespaces/{namespace}/exports/{name}
+    oas_schema: com.nokia.eda.nats.v1.Export
+  - model_name: publisher_list
+    oas_endpoint: /apps/nats.eda.nokia.com/v1/namespaces/{namespace}/publishers
+    oas_schema: com.nokia.eda.nats.v1.PublisherList
+  - model_name: publisher
+    oas_endpoint: /apps/nats.eda.nokia.com/v1/namespaces/{namespace}/publishers/{name}
+    oas_schema: com.nokia.eda.nats.v1.Publisher
+
+resources:
+  - model_name: cluster_export
+    oas_endpoint: /apps/nats.eda.nokia.com/v1/clusterexports
+    oas_schema: com.nokia.eda.nats.v1.ClusterExport
+  - model_name: cluster_publisher
+    oas_endpoint: /apps/nats.eda.nokia.com/v1/clusterpublishers
+    oas_schema: com.nokia.eda.nats.v1.ClusterPublisher
+  - model_name: export
+    oas_endpoint: /apps/nats.eda.nokia.com/v1/namespaces/{namespace}/exports
+    oas_schema: com.nokia.eda.nats.v1.Export
+  - model_name: publisher
+    oas_endpoint: /apps/nats.eda.nokia.com/v1/namespaces/{namespace}/publishers
+    oas_schema: com.nokia.eda.nats.v1.Publisher
+
+qualified:
+  datasources:
+    - oas_schema: IntentTargets
+      get: /apps/nats.eda.nokia.com/v1/clusterexports/{name}/_targets
+    - oas_schema: ResourceHistory
+      get: /apps/nats.eda.nokia.com/v1/clusterexports/{name}/_revs
+    - oas_schema: UIResult
+      get: /apps/nats.eda.nokia.com/v1/_ui/{pathname}
+    - oas_schema: com.nokia.eda.nats.v1.ClusterExport_DeletedResources
+      get: /apps/nats.eda.nokia.com/v1/clusterexports/_deleted
+    - oas_schema: com.nokia.eda.nats.v1.ClusterPublisher_DeletedResources
+      get: /apps/nats.eda.nokia.com/v1/clusterpublishers/_deleted
+    - oas_schema: com.nokia.eda.nats.v1.Export_DeletedResources
+      get: /apps/nats.eda.nokia.com/v1/namespaces/{namespace}/exports/_deleted
+    - oas_schema: com.nokia.eda.nats.v1.Publisher_DeletedResources
+      get: /apps/nats.eda.nokia.com/v1/namespaces/{namespace}/publishers/_deleted
+  resources:
