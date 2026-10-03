@@ -184,46 +184,46 @@
                     {
                         "name": "spec",
                         "single_nested": {
-                            "computed_optional_required": "optional",
+                            "computed_optional_required": "computed",
                             "attributes": [
                                 {
                                     "name": "description",
                                     "string": {
-                                        "computed_optional_required": "optional",
+                                        "computed_optional_required": "computed",
                                         "description": "A short description of the export rules."
                                     }
                                 },
                                 {
                                     "name": "destinations",
                                     "list_nested": {
-                                        "computed_optional_required": "optional",
+                                        "computed_optional_required": "computed",
                                         "nested_object": {
                                             "attributes": [
                                                 {
                                                     "name": "name",
                                                     "string": {
-                                                        "computed_optional_required": "optional",
+                                                        "computed_optional_required": "computed",
                                                         "description": "Cluster Publisher name."
                                                     }
                                                 },
                                                 {
                                                     "name": "subject",
                                                     "string": {
-                                                        "computed_optional_required": "optional",
+                                                        "computed_optional_required": "computed",
                                                         "description": "NATS or Jetstream subject."
                                                     }
                                                 },
                                                 {
                                                     "name": "subject_from_js_path",
                                                     "bool": {
-                                                        "computed_optional_required": "optional",
+                                                        "computed_optional_required": "computed",
                                                         "description": "If true, the subject name is based on the received JsPath."
                                                     }
                                                 },
                                                 {
                                                     "name": "subject_prefix",
                                                     "string": {
-                                                        "computed_optional_required": "optional",
+                                                        "computed_optional_required": "computed",
                                                         "description": "A prefix to be appended to the subject in case it's based on the received JsPath."
                                                     }
                                                 }
@@ -235,24 +235,24 @@
                                 {
                                     "name": "enabled",
                                     "bool": {
-                                        "computed_optional_required": "optional",
+                                        "computed_optional_required": "computed",
                                         "description": "Specifies if the Export rules are enabled or not."
                                     }
                                 },
                                 {
                                     "name": "exports",
                                     "single_nested": {
-                                        "computed_optional_required": "optional",
+                                        "computed_optional_required": "computed",
                                         "attributes": [
                                             {
                                                 "name": "alarms_1",
                                                 "single_nested": {
-                                                    "computed_optional_required": "optional",
+                                                    "computed_optional_required": "computed",
                                                     "attributes": [
                                                         {
                                                             "name": "exclude",
                                                             "list": {
-                                                                "computed_optional_required": "optional",
+                                                                "computed_optional_required": "computed",
                                                                 "element_type": {
                                                                     "string": {}
                                                                 },
@@ -262,7 +262,7 @@
                                                         {
                                                             "name": "include",
                                                             "list": {
-                                                                "computed_optional_required": "optional",
+                                                                "computed_optional_required": "computed",
                                                                 "element_type": {
                                                                     "string": {}
                                                                 },
@@ -272,7 +272,7 @@
                                                         {
                                                             "name": "namespaces",
                                                             "list": {
-                                                                "computed_optional_required": "optional",
+                                                                "computed_optional_required": "computed",
                                                                 "element_type": {
                                                                     "string": {}
                                                                 },
@@ -286,13 +286,13 @@
                                             {
                                                 "name": "query",
                                                 "list_nested": {
-                                                    "computed_optional_required": "optional",
+                                                    "computed_optional_required": "computed",
                                                     "nested_object": {
                                                         "attributes": [
                                                             {
                                                                 "name": "fields",
                                                                 "list": {
-                                                                    "computed_optional_required": "optional",
+                                                                    "computed_optional_required": "computed",
                                                                     "element_type": {
                                                                         "string": {}
                                                                     },
@@ -302,35 +302,35 @@
                                                             {
                                                                 "name": "include_timestamps",
                                                                 "bool": {
-                                                                    "computed_optional_required": "optional",
+                                                                    "computed_optional_required": "computed",
                                                                     "description": "Include the export timestamp in the published message."
                                                                 }
                                                             },
                                                             {
                                                                 "name": "mode",
                                                                 "string": {
-                                                                    "computed_optional_required": "optional",
+                                                                    "computed_optional_required": "computed",
                                                                     "description": "Export mode."
                                                                 }
                                                             },
                                                             {
                                                                 "name": "path",
                                                                 "string": {
-                                                                    "computed_optional_required": "optional",
+                                                                    "computed_optional_required": "computed",
                                                                     "description": "The EDB path to export, in the format '.node.srl.interface'.\nShould NOT include the namespace element."
                                                                 }
                                                             },
                                                             {
                                                                 "name": "period",
                                                                 "int64": {
-                                                                    "computed_optional_required": "optional",
+                                                                    "computed_optional_required": "computed",
                                                                     "description": "Export period in seconds. Applicable if mode is set to 'periodic' or 'both'."
                                                                 }
                                                             },
                                                             {
                                                                 "name": "where",
                                                                 "string": {
-                                                                    "computed_optional_required": "optional",
+                                                                    "computed_optional_required": "computed",
                                                                     "description": "A where clause to use for the query, e.g. 'oper-state = down'. You can omit enclosing parentheses."
                                                                 }
                                                             }
@@ -500,46 +500,46 @@
                                     {
                                         "name": "spec",
                                         "single_nested": {
-                                            "computed_optional_required": "optional",
+                                            "computed_optional_required": "computed",
                                             "attributes": [
                                                 {
                                                     "name": "description",
                                                     "string": {
-                                                        "computed_optional_required": "optional",
+                                                        "computed_optional_required": "computed",
                                                         "description": "A short description of the export rules."
                                                     }
                                                 },
                                                 {
                                                     "name": "destinations",
                                                     "list_nested": {
-                                                        "computed_optional_required": "optional",
+                                                        "computed_optional_required": "computed",
                                                         "nested_object": {
                                                             "attributes": [
                                                                 {
                                                                     "name": "name",
                                                                     "string": {
-                                                                        "computed_optional_required": "optional",
+                                                                        "computed_optional_required": "computed",
                                                                         "description": "Cluster Publisher name."
                                                                     }
                                                                 },
                                                                 {
                                                                     "name": "subject",
                                                                     "string": {
-                                                                        "computed_optional_required": "optional",
+                                                                        "computed_optional_required": "computed",
                                                                         "description": "NATS or Jetstream subject."
                                                                     }
                                                                 },
                                                                 {
                                                                     "name": "subject_from_js_path",
                                                                     "bool": {
-                                                                        "computed_optional_required": "optional",
+                                                                        "computed_optional_required": "computed",
                                                                         "description": "If true, the subject name is based on the received JsPath."
                                                                     }
                                                                 },
                                                                 {
                                                                     "name": "subject_prefix",
                                                                     "string": {
-                                                                        "computed_optional_required": "optional",
+                                                                        "computed_optional_required": "computed",
                                                                         "description": "A prefix to be appended to the subject in case it's based on the received JsPath."
                                                                     }
                                                                 }
@@ -551,24 +551,24 @@
                                                 {
                                                     "name": "enabled",
                                                     "bool": {
-                                                        "computed_optional_required": "optional",
+                                                        "computed_optional_required": "computed",
                                                         "description": "Specifies if the Export rules are enabled or not."
                                                     }
                                                 },
                                                 {
                                                     "name": "exports",
                                                     "single_nested": {
-                                                        "computed_optional_required": "optional",
+                                                        "computed_optional_required": "computed",
                                                         "attributes": [
                                                             {
                                                                 "name": "alarms_1",
                                                                 "single_nested": {
-                                                                    "computed_optional_required": "optional",
+                                                                    "computed_optional_required": "computed",
                                                                     "attributes": [
                                                                         {
                                                                             "name": "exclude",
                                                                             "list": {
-                                                                                "computed_optional_required": "optional",
+                                                                                "computed_optional_required": "computed",
                                                                                 "element_type": {
                                                                                     "string": {}
                                                                                 },
@@ -578,7 +578,7 @@
                                                                         {
                                                                             "name": "include",
                                                                             "list": {
-                                                                                "computed_optional_required": "optional",
+                                                                                "computed_optional_required": "computed",
                                                                                 "element_type": {
                                                                                     "string": {}
                                                                                 },
@@ -588,7 +588,7 @@
                                                                         {
                                                                             "name": "namespaces",
                                                                             "list": {
-                                                                                "computed_optional_required": "optional",
+                                                                                "computed_optional_required": "computed",
                                                                                 "element_type": {
                                                                                     "string": {}
                                                                                 },
@@ -602,13 +602,13 @@
                                                             {
                                                                 "name": "query",
                                                                 "list_nested": {
-                                                                    "computed_optional_required": "optional",
+                                                                    "computed_optional_required": "computed",
                                                                     "nested_object": {
                                                                         "attributes": [
                                                                             {
                                                                                 "name": "fields",
                                                                                 "list": {
-                                                                                    "computed_optional_required": "optional",
+                                                                                    "computed_optional_required": "computed",
                                                                                     "element_type": {
                                                                                         "string": {}
                                                                                     },
@@ -618,35 +618,35 @@
                                                                             {
                                                                                 "name": "include_timestamps",
                                                                                 "bool": {
-                                                                                    "computed_optional_required": "optional",
+                                                                                    "computed_optional_required": "computed",
                                                                                     "description": "Include the export timestamp in the published message."
                                                                                 }
                                                                             },
                                                                             {
                                                                                 "name": "mode",
                                                                                 "string": {
-                                                                                    "computed_optional_required": "optional",
+                                                                                    "computed_optional_required": "computed",
                                                                                     "description": "Export mode."
                                                                                 }
                                                                             },
                                                                             {
                                                                                 "name": "path",
                                                                                 "string": {
-                                                                                    "computed_optional_required": "optional",
+                                                                                    "computed_optional_required": "computed",
                                                                                     "description": "The EDB path to export, in the format '.node.srl.interface'.\nShould NOT include the namespace element."
                                                                                 }
                                                                             },
                                                                             {
                                                                                 "name": "period",
                                                                                 "int64": {
-                                                                                    "computed_optional_required": "optional",
+                                                                                    "computed_optional_required": "computed",
                                                                                     "description": "Export period in seconds. Applicable if mode is set to 'periodic' or 'both'."
                                                                                 }
                                                                             },
                                                                             {
                                                                                 "name": "where",
                                                                                 "string": {
-                                                                                    "computed_optional_required": "optional",
+                                                                                    "computed_optional_required": "computed",
                                                                                     "description": "A where clause to use for the query, e.g. 'oper-state = down'. You can omit enclosing parentheses."
                                                                                 }
                                                                             }
@@ -800,78 +800,78 @@
                     {
                         "name": "spec",
                         "single_nested": {
-                            "computed_optional_required": "optional",
+                            "computed_optional_required": "computed",
                             "attributes": [
                                 {
                                     "name": "address",
                                     "string": {
-                                        "computed_optional_required": "optional",
+                                        "computed_optional_required": "computed",
                                         "description": "Comma-separated NATS or Jetstream cluster addresses"
                                     }
                                 },
                                 {
                                     "name": "client_name",
                                     "string": {
-                                        "computed_optional_required": "optional",
+                                        "computed_optional_required": "computed",
                                         "description": "NATS client name."
                                     }
                                 },
                                 {
                                     "name": "credentials_secret_name",
                                     "string": {
-                                        "computed_optional_required": "optional",
+                                        "computed_optional_required": "computed",
                                         "description": "NATS Credentials. A secret name with a 'username' and 'password' keys."
                                     }
                                 },
                                 {
                                     "name": "max_pending_acks",
                                     "int64": {
-                                        "computed_optional_required": "optional",
+                                        "computed_optional_required": "computed",
                                         "description": "The maximum outstanding async publishes that can be inflight at one time"
                                     }
                                 },
                                 {
                                     "name": "max_wait",
                                     "int64": {
-                                        "computed_optional_required": "optional",
+                                        "computed_optional_required": "computed",
                                         "description": "The maximum time (in seconds) a sync publisher waits for an acknowledgment."
                                     }
                                 },
                                 {
                                     "name": "tls",
                                     "single_nested": {
-                                        "computed_optional_required": "optional",
+                                        "computed_optional_required": "computed",
                                         "attributes": [
                                             {
                                                 "name": "from_files",
                                                 "single_nested": {
-                                                    "computed_optional_required": "optional",
+                                                    "computed_optional_required": "computed",
                                                     "attributes": [
                                                         {
                                                             "name": "ca_file",
                                                             "string": {
-                                                                "computed_optional_required": "optional",
+                                                                "computed_optional_required": "computed",
                                                                 "description": "Path to a certificate authority file."
                                                             }
                                                         },
                                                         {
                                                             "name": "cert_file",
                                                             "string": {
-                                                                "computed_optional_required": "optional",
+                                                                "computed_optional_required": "computed",
                                                                 "description": "The client certificate file location."
                                                             }
                                                         },
                                                         {
                                                             "name": "key_file",
                                                             "string": {
-                                                                "computed_optional_required": "optional",
+                                                                "computed_optional_required": "computed",
                                                                 "description": "The client private key location."
                                                             }
                                                         },
                                                         {
                                                             "name": "skip_verify",
                                                             "bool": {
-                                                                "computed_optional_required": "optional",
+                                                                "computed_optional_required": "computed",
                                                                 "description": "If true the client will not verify the server's certificate."
                                                             }
                                                         }
@@ -882,14 +882,14 @@
                                             {
                                                 "name": "from_secret",
                                                 "string": {
-                                                    "computed_optional_required": "optional",
+                                                    "computed_optional_required": "computed",
                                                     "description": "Secret containing a `tls.crt`, a `tls.key` and a `ca.crt` keys.\nBoth `tls.crt` and `tls.key` must be present.\nIf `ca.crt` is not present and `.trustBundle` is not set\nthe remote server certificate is not verified."
                                                 }
                                             },
                                             {
                                                 "name": "trust_bundle",
                                                 "string": {
-                                                    "computed_optional_required": "optional",
+                                                    "computed_optional_required": "computed",
                                                     "description": "ConfigMap containing a set of trust bundles (key `trust-bundle.pem`) used to\nverify the remote server certificates."
                                                 }
                                             }
@@ -900,7 +900,7 @@
                                 {
                                     "name": "type",
                                     "string": {
-                                        "computed_optional_required": "optional",
+                                        "computed_optional_required": "computed",
                                         "description": "The NATS cluster type: NATS or Jetstream"
                                     }
                                 }
@@ -1084,78 +1084,78 @@
                                     {
                                         "name": "spec",
                                         "single_nested": {
-                                            "computed_optional_required": "optional",
+                                            "computed_optional_required": "computed",
                                             "attributes": [
                                                 {
                                                     "name": "address",
                                                     "string": {
-                                                        "computed_optional_required": "optional",
+                                                        "computed_optional_required": "computed",
                                                         "description": "Comma-separated NATS or Jetstream cluster addresses"
                                                     }
                                                 },
                                                 {
                                                     "name": "client_name",
                                                     "string": {
-                                                        "computed_optional_required": "optional",
+                                                        "computed_optional_required": "computed",
                                                         "description": "NATS client name."
                                                     }
                                                 },
                                                 {
                                                     "name": "credentials_secret_name",
                                                     "string": {
-                                                        "computed_optional_required": "optional",
+                                                        "computed_optional_required": "computed",
                                                         "description": "NATS Credentials. A secret name with a 'username' and 'password' keys."
                                                     }
                                                 },
                                                 {
                                                     "name": "max_pending_acks",
                                                     "int64": {
-                                                        "computed_optional_required": "optional",
+                                                        "computed_optional_required": "computed",
                                                         "description": "The maximum outstanding async publishes that can be inflight at one time"
                                                     }
                                                 },
                                                 {
                                                     "name": "max_wait",
                                                     "int64": {
-                                                        "computed_optional_required": "optional",
+                                                        "computed_optional_required": "computed",
                                                         "description": "The maximum time (in seconds) a sync publisher waits for an acknowledgment."
                                                     }
                                                 },
                                                 {
                                                     "name": "tls",
                                                     "single_nested": {
-                                                        "computed_optional_required": "optional",
+                                                        "computed_optional_required": "computed",
                                                         "attributes": [
                                                             {
                                                                 "name": "from_files",
                                                                 "single_nested": {
-                                                                    "computed_optional_required": "optional",
+                                                                    "computed_optional_required": "computed",
                                                                     "attributes": [
                                                                         {
                                                                             "name": "ca_file",
                                                                             "string": {
-                                                                                "computed_optional_required": "optional",
+                                                                                "computed_optional_required": "computed",
                                                                                 "description": "Path to a certificate authority file."
                                                                             }
                                                                         },
                                                                         {
                                                                             "name": "cert_file",
                                                                             "string": {
-                                                                                "computed_optional_required": "optional",
+                                                                                "computed_optional_required": "computed",
                                                                                 "description": "The client certificate file location."
                                                                             }
                                                                         },
                                                                         {
                                                                             "name": "key_file",
                                                                             "string": {
-                                                                                "computed_optional_required": "optional",
+                                                                                "computed_optional_required": "computed",
                                                                                 "description": "The client private key location."
                                                                             }
                                                                         },
                                                                         {
                                                                             "name": "skip_verify",
                                                                             "bool": {
-                                                                                "computed_optional_required": "optional",
+                                                                                "computed_optional_required": "computed",
                                                                                 "description": "If true the client will not verify the server's certificate."
                                                                             }
                                                                         }
@@ -1166,14 +1166,14 @@
                                                             {
                                                                 "name": "from_secret",
                                                                 "string": {
-                                                                    "computed_optional_required": "optional",
+                                                                    "computed_optional_required": "computed",
                                                                     "description": "Secret containing a `tls.crt`, a `tls.key` and a `ca.crt` keys.\nBoth `tls.crt` and `tls.key` must be present.\nIf `ca.crt` is not present and `.trustBundle` is not set\nthe remote server certificate is not verified."
                                                                 }
                                                             },
                                                             {
                                                                 "name": "trust_bundle",
                                                                 "string": {
-                                                                    "computed_optional_required": "optional",
+                                                                    "computed_optional_required": "computed",
                                                                     "description": "ConfigMap containing a set of trust bundles (key `trust-bundle.pem`) used to\nverify the remote server certificates."
                                                                 }
                                                             }
@@ -1184,7 +1184,7 @@
                                                 {
                                                     "name": "type",
                                                     "string": {
-                                                        "computed_optional_required": "optional",
+                                                        "computed_optional_required": "computed",
                                                         "description": "The NATS cluster type: NATS or Jetstream"
                                                     }
                                                 }
@@ -1359,46 +1359,46 @@
                     {
                         "name": "spec",
                         "single_nested": {
-                            "computed_optional_required": "optional",
+                            "computed_optional_required": "computed",
                             "attributes": [
                                 {
                                     "name": "description",
                                     "string": {
-                                        "computed_optional_required": "optional",
+                                        "computed_optional_required": "computed",
                                         "description": "A short description of the export rules."
                                     }
                                 },
                                 {
                                     "name": "destinations",
                                     "list_nested": {
-                                        "computed_optional_required": "optional",
+                                        "computed_optional_required": "computed",
                                         "nested_object": {
                                             "attributes": [
                                                 {
                                                     "name": "name",
                                                     "string": {
-                                                        "computed_optional_required": "optional",
+                                                        "computed_optional_required": "computed",
                                                         "description": "Publisher name."
                                                     }
                                                 },
                                                 {
                                                     "name": "subject",
                                                     "string": {
-                                                        "computed_optional_required": "optional",
+                                                        "computed_optional_required": "computed",
                                                         "description": "NATS or Jetstream subject."
                                                     }
                                                 },
                                                 {
                                                     "name": "subject_from_js_path",
                                                     "bool": {
-                                                        "computed_optional_required": "optional",
+                                                        "computed_optional_required": "computed",
                                                         "description": "If true, the subject name is based on the received JsPath."
                                                     }
                                                 },
                                                 {
                                                     "name": "subject_prefix",
                                                     "string": {
-                                                        "computed_optional_required": "optional",
+                                                        "computed_optional_required": "computed",
                                                         "description": "A prefix to be appended to the subject in case it's based on the received JsPath."
                                                     }
                                                 }
@@ -1410,24 +1410,24 @@
                                 {
                                     "name": "enabled",
                                     "bool": {
-                                        "computed_optional_required": "optional",
+                                        "computed_optional_required": "computed",
                                         "description": "Specifies if the Export rules are enabled or not."
                                     }
                                 },
                                 {
                                     "name": "exports",
                                     "single_nested": {
-                                        "computed_optional_required": "optional",
+                                        "computed_optional_required": "computed",
                                         "attributes": [
                                             {
                                                 "name": "alarms_1",
                                                 "single_nested": {
-                                                    "computed_optional_required": "optional",
+                                                    "computed_optional_required": "computed",
                                                     "attributes": [
                                                         {
                                                             "name": "exclude",
                                                             "list": {
-                                                                "computed_optional_required": "optional",
+                                                                "computed_optional_required": "computed",
                                                                 "element_type": {
                                                                     "string": {}
                                                                 },
@@ -1437,7 +1437,7 @@
                                                         {
                                                             "name": "include",
                                                             "list": {
-                                                                "computed_optional_required": "optional",
+                                                                "computed_optional_required": "computed",
                                                                 "element_type": {
                                                                     "string": {}
                                                                 },
@@ -1451,13 +1451,13 @@
                                             {
                                                 "name": "query",
                                                 "list_nested": {
-                                                    "computed_optional_required": "optional",
+                                                    "computed_optional_required": "computed",
                                                     "nested_object": {
                                                         "attributes": [
                                                             {
                                                                 "name": "fields",
                                                                 "list": {
-                                                                    "computed_optional_required": "optional",
+                                                                    "computed_optional_required": "computed",
                                                                     "element_type": {
                                                                         "string": {}
                                                                     },
@@ -1467,35 +1467,35 @@
                                                             {
                                                                 "name": "include_timestamps",
                                                                 "bool": {
-                                                                    "computed_optional_required": "optional",
+                                                                    "computed_optional_required": "computed",
                                                                     "description": "Include the export timestamp in the published message."
                                                                 }
                                                             },
                                                             {
                                                                 "name": "mode",
                                                                 "string": {
-                                                                    "computed_optional_required": "optional",
+                                                                    "computed_optional_required": "computed",
                                                                     "description": "Export mode."
                                                                 }
                                                             },
                                                             {
                                                                 "name": "path",
                                                                 "string": {
-                                                                    "computed_optional_required": "optional",
+                                                                    "computed_optional_required": "computed",
                                                                     "description": "The EDB path to export, in the format '.node.srl.interface'.\nShould NOT include the namespace element."
                                                                 }
                                                             },
                                                             {
                                                                 "name": "period",
                                                                 "int64": {
-                                                                    "computed_optional_required": "optional",
+                                                                    "computed_optional_required": "computed",
                                                                     "description": "Export period in seconds. Applicable if mode is set to 'periodic' or 'both'."
                                                                 }
                                                             },
                                                             {
                                                                 "name": "where",
                                                                 "string": {
-                                                                    "computed_optional_required": "optional",
+                                                                    "computed_optional_required": "computed",
                                                                     "description": "A where clause to use for the query, e.g. 'oper-state = down'. You can omit enclosing parentheses."
                                                                 }
                                                             }
@@ -1672,46 +1672,46 @@
                                     {
                                         "name": "spec",
                                         "single_nested": {
-                                            "computed_optional_required": "optional",
+                                            "computed_optional_required": "computed",
                                             "attributes": [
                                                 {
                                                     "name": "description",
                                                     "string": {
-                                                        "computed_optional_required": "optional",
+                                                        "computed_optional_required": "computed",
                                                         "description": "A short description of the export rules."
                                                     }
                                                 },
                                                 {
                                                     "name": "destinations",
                                                     "list_nested": {
-                                                        "computed_optional_required": "optional",
+                                                        "computed_optional_required": "computed",
                                                         "nested_object": {
                                                             "attributes": [
                                                                 {
                                                                     "name": "name",
                                                                     "string": {
-                                                                        "computed_optional_required": "optional",
+                                                                        "computed_optional_required": "computed",
                                                                         "description": "Publisher name."
                                                                     }
                                                                 },
                                                                 {
                                                                     "name": "subject",
                                                                     "string": {
-                                                                        "computed_optional_required": "optional",
+                                                                        "computed_optional_required": "computed",
                                                                         "description": "NATS or Jetstream subject."
                                                                     }
                                                                 },
                                                                 {
                                                                     "name": "subject_from_js_path",
                                                                     "bool": {
-                                                                        "computed_optional_required": "optional",
+                                                                        "computed_optional_required": "computed",
                                                                         "description": "If true, the subject name is based on the received JsPath."
                                                                     }
                                                                 },
                                                                 {
                                                                     "name": "subject_prefix",
                                                                     "string": {
-                                                                        "computed_optional_required": "optional",
+                                                                        "computed_optional_required": "computed",
                                                                         "description": "A prefix to be appended to the subject in case it's based on the received JsPath."
                                                                     }
                                                                 }
@@ -1723,24 +1723,24 @@
                                                 {
                                                     "name": "enabled",
                                                     "bool": {
-                                                        "computed_optional_required": "optional",
+                                                        "computed_optional_required": "computed",
                                                         "description": "Specifies if the Export rules are enabled or not."
                                                     }
                                                 },
                                                 {
                                                     "name": "exports",
                                                     "single_nested": {
-                                                        "computed_optional_required": "optional",
+                                                        "computed_optional_required": "computed",
                                                         "attributes": [
                                                             {
                                                                 "name": "alarms_1",
                                                                 "single_nested": {
-                                                                    "computed_optional_required": "optional",
+                                                                    "computed_optional_required": "computed",
                                                                     "attributes": [
                                                                         {
                                                                             "name": "exclude",
                                                                             "list": {
-                                                                                "computed_optional_required": "optional",
+                                                                                "computed_optional_required": "computed",
                                                                                 "element_type": {
                                                                                     "string": {}
                                                                                 },
@@ -1750,7 +1750,7 @@
                                                                         {
                                                                             "name": "include",
                                                                             "list": {
-                                                                                "computed_optional_required": "optional",
+                                                                                "computed_optional_required": "computed",
                                                                                 "element_type": {
                                                                                     "string": {}
                                                                                 },
@@ -1764,13 +1764,13 @@
                                                             {
                                                                 "name": "query",
                                                                 "list_nested": {
-                                                                    "computed_optional_required": "optional",
+                                                                    "computed_optional_required": "computed",
                                                                     "nested_object": {
                                                                         "attributes": [
                                                                             {
                                                                                 "name": "fields",
                                                                                 "list": {
-                                                                                    "computed_optional_required": "optional",
+                                                                                    "computed_optional_required": "computed",
                                                                                     "element_type": {
                                                                                         "string": {}
                                                                                     },
@@ -1780,35 +1780,35 @@
                                                                             {
                                                                                 "name": "include_timestamps",
                                                                                 "bool": {
-                                                                                    "computed_optional_required": "optional",
+                                                                                    "computed_optional_required": "computed",
                                                                                     "description": "Include the export timestamp in the published message."
                                                                                 }
                                                                             },
                                                                             {
                                                                                 "name": "mode",
                                                                                 "string": {
-                                                                                    "computed_optional_required": "optional",
+                                                                                    "computed_optional_required": "computed",
                                                                                     "description": "Export mode."
                                                                                 }
                                                                             },
                                                                             {
                                                                                 "name": "path",
                                                                                 "string": {
-                                                                                    "computed_optional_required": "optional",
+                                                                                    "computed_optional_required": "computed",
                                                                                     "description": "The EDB path to export, in the format '.node.srl.interface'.\nShould NOT include the namespace element."
                                                                                 }
                                                                             },
                                                                             {
                                                                                 "name": "period",
                                                                                 "int64": {
-                                                                                    "computed_optional_required": "optional",
+                                                                                    "computed_optional_required": "computed",
                                                                                     "description": "Export period in seconds. Applicable if mode is set to 'periodic' or 'both'."
                                                                                 }
                                                                             },
                                                                             {
                                                                                 "name": "where",
                                                                                 "string": {
-                                                                                    "computed_optional_required": "optional",
+                                                                                    "computed_optional_required": "computed",
                                                                                     "description": "A where clause to use for the query, e.g. 'oper-state = down'. You can omit enclosing parentheses."
                                                                                 }
                                                                             }
@@ -1969,78 +1969,78 @@
                     {
                         "name": "spec",
                         "single_nested": {
-                            "computed_optional_required": "optional",
+                            "computed_optional_required": "computed",
                             "attributes": [
                                 {
                                     "name": "address",
                                     "string": {
-                                        "computed_optional_required": "optional",
+                                        "computed_optional_required": "computed",
                                         "description": "Comma-separated NATS or Jetstream cluster addresses"
                                     }
                                 },
                                 {
                                     "name": "client_name",
                                     "string": {
-                                        "computed_optional_required": "optional",
+                                        "computed_optional_required": "computed",
                                         "description": "NATS client name."
                                     }
                                 },
                                 {
                                     "name": "credentials_secret_name",
                                     "string": {
-                                        "computed_optional_required": "optional",
+                                        "computed_optional_required": "computed",
                                         "description": "NATS Credentials. A secret name with a 'username' and 'password' keys."
                                     }
                                 },
                                 {
                                     "name": "max_pending_acks",
                                     "int64": {
-                                        "computed_optional_required": "optional",
+                                        "computed_optional_required": "computed",
                                         "description": "The maximum outstanding async publishes that can be inflight at one time"
                                     }
                                 },
                                 {
                                     "name": "max_wait",
                                     "int64": {
-                                        "computed_optional_required": "optional",
+                                        "computed_optional_required": "computed",
                                         "description": "The maximum time (in seconds) a sync publisher waits for an acknowledgment."
                                     }
                                 },
                                 {
                                     "name": "tls",
                                     "single_nested": {
-                                        "computed_optional_required": "optional",
+                                        "computed_optional_required": "computed",
                                         "attributes": [
                                             {
                                                 "name": "from_files",
                                                 "single_nested": {
-                                                    "computed_optional_required": "optional",
+                                                    "computed_optional_required": "computed",
                                                     "attributes": [
                                                         {
                                                             "name": "ca_file",
                                                             "string": {
-                                                                "computed_optional_required": "optional",
+                                                                "computed_optional_required": "computed",
                                                                 "description": "Path to a certificate authority file."
                                                             }
                                                         },
                                                         {
                                                             "name": "cert_file",
                                                             "string": {
-                                                                "computed_optional_required": "optional",
+                                                                "computed_optional_required": "computed",
                                                                 "description": "The client certificate file location."
                                                             }
                                                         },
                                                         {
                                                             "name": "key_file",
                                                             "string": {
-                                                                "computed_optional_required": "optional",
+                                                                "computed_optional_required": "computed",
                                                                 "description": "The client private key location."
                                                             }
                                                         },
                                                         {
                                                             "name": "skip_verify",
                                                             "bool": {
-                                                                "computed_optional_required": "optional",
+                                                                "computed_optional_required": "computed",
                                                                 "description": "If true the client will not verify the server's certificate."
                                                             }
                                                         }
@@ -2051,14 +2051,14 @@
                                             {
                                                 "name": "from_secret",
                                                 "string": {
-                                                    "computed_optional_required": "optional",
+                                                    "computed_optional_required": "computed",
                                                     "description": "Secret containing a `tls.crt`, a `tls.key` and a `ca.crt` keys.\nBoth `tls.crt` and `tls.key` must be present.\nIf `ca.crt` is not present and `.trustBundle` is not set\nthe remote server certificate is not verified."
                                                 }
                                             },
                                             {
                                                 "name": "trust_bundle",
                                                 "string": {
-                                                    "computed_optional_required": "optional",
+                                                    "computed_optional_required": "computed",
                                                     "description": "ConfigMap containing a set of trust bundles (key `trust-bundle.pem`) used to\nverify the remote server certificates."
                                                 }
                                             }
@@ -2069,7 +2069,7 @@
                                 {
                                     "name": "type",
                                     "string": {
-                                        "computed_optional_required": "optional",
+                                        "computed_optional_required": "computed",
                                         "description": "The NATS cluster type: NATS or Jetstream"
                                     }
                                 }
@@ -2260,78 +2260,78 @@
                                     {
                                         "name": "spec",
                                         "single_nested": {
-                                            "computed_optional_required": "optional",
+                                            "computed_optional_required": "computed",
                                             "attributes": [
                                                 {
                                                     "name": "address",
                                                     "string": {
-                                                        "computed_optional_required": "optional",
+                                                        "computed_optional_required": "computed",
                                                         "description": "Comma-separated NATS or Jetstream cluster addresses"
                                                     }
                                                 },
                                                 {
                                                     "name": "client_name",
                                                     "string": {
-                                                        "computed_optional_required": "optional",
+                                                        "computed_optional_required": "computed",
                                                         "description": "NATS client name."
                                                     }
                                                 },
                                                 {
                                                     "name": "credentials_secret_name",
                                                     "string": {
-                                                        "computed_optional_required": "optional",
+                                                        "computed_optional_required": "computed",
                                                         "description": "NATS Credentials. A secret name with a 'username' and 'password' keys."
                                                     }
                                                 },
                                                 {
                                                     "name": "max_pending_acks",
                                                     "int64": {
-                                                        "computed_optional_required": "optional",
+                                                        "computed_optional_required": "computed",
                                                         "description": "The maximum outstanding async publishes that can be inflight at one time"
                                                     }
                                                 },
                                                 {
                                                     "name": "max_wait",
                                                     "int64": {
-                                                        "computed_optional_required": "optional",
+                                                        "computed_optional_required": "computed",
                                                         "description": "The maximum time (in seconds) a sync publisher waits for an acknowledgment."
                                                     }
                                                 },
                                                 {
                                                     "name": "tls",
                                                     "single_nested": {
-                                                        "computed_optional_required": "optional",
+                                                        "computed_optional_required": "computed",
                                                         "attributes": [
                                                             {
                                                                 "name": "from_files",
                                                                 "single_nested": {
-                                                                    "computed_optional_required": "optional",
+                                                                    "computed_optional_required": "computed",
                                                                     "attributes": [
                                                                         {
                                                                             "name": "ca_file",
                                                                             "string": {
-                                                                                "computed_optional_required": "optional",
+                                                                                "computed_optional_required": "computed",
                                                                                 "description": "Path to a certificate authority file."
                                                                             }
                                                                         },
                                                                         {
                                                                             "name": "cert_file",
                                                                             "string": {
-                                                                                "computed_optional_required": "optional",
+                                                                                "computed_optional_required": "computed",
                                                                                 "description": "The client certificate file location."
                                                                             }
                                                                         },
                                                                         {
                                                                             "name": "key_file",
                                                                             "string": {
-                                                                                "computed_optional_required": "optional",
+                                                                                "computed_optional_required": "computed",
                                                                                 "description": "The client private key location."
                                                                             }
                                                                         },
                                                                         {
                                                                             "name": "skip_verify",
                                                                             "bool": {
-                                                                                "computed_optional_required": "optional",
+                                                                                "computed_optional_required": "computed",
                                                                                 "description": "If true the client will not verify the server's certificate."
                                                                             }
                                                                         }
@@ -2342,14 +2342,14 @@
                                                             {
                                                                 "name": "from_secret",
                                                                 "string": {
-                                                                    "computed_optional_required": "optional",
+                                                                    "computed_optional_required": "computed",
                                                                     "description": "Secret containing a `tls.crt`, a `tls.key` and a `ca.crt` keys.\nBoth `tls.crt` and `tls.key` must be present.\nIf `ca.crt` is not present and `.trustBundle` is not set\nthe remote server certificate is not verified."
                                                                 }
                                                             },
                                                             {
                                                                 "name": "trust_bundle",
                                                                 "string": {
-                                                                    "computed_optional_required": "optional",
+                                                                    "computed_optional_required": "computed",
                                                                     "description": "ConfigMap containing a set of trust bundles (key `trust-bundle.pem`) used to\nverify the remote server certificates."
                                                                 }
                                                             }
@@ -2360,7 +2360,7 @@
                                                 {
                                                     "name": "type",
                                                     "string": {
-                                                        "computed_optional_required": "optional",
+                                                        "computed_optional_required": "computed",
                                                         "description": "The NATS cluster type: NATS or Jetstream"
                                                     }
                                                 }
@@ -2659,7 +2659,7 @@
                                 {
                                     "name": "description",
                                     "string": {
-                                        "computed_optional_required": "optional",
+                                        "computed_optional_required": "computed_optional",
                                         "description": "A short description of the export rules."
                                     }
                                 },
@@ -2679,21 +2679,21 @@
                                                 {
                                                     "name": "subject",
                                                     "string": {
-                                                        "computed_optional_required": "optional",
+                                                        "computed_optional_required": "computed_optional",
                                                         "description": "NATS or Jetstream subject."
                                                     }
                                                 },
                                                 {
                                                     "name": "subject_from_js_path",
                                                     "bool": {
-                                                        "computed_optional_required": "optional",
+                                                        "computed_optional_required": "computed_optional",
                                                         "description": "If true, the subject name is based on the received JsPath."
                                                     }
                                                 },
                                                 {
                                                     "name": "subject_prefix",
                                                     "string": {
-                                                        "computed_optional_required": "optional",
+                                                        "computed_optional_required": "computed_optional",
                                                         "description": "A prefix to be appended to the subject in case it's based on the received JsPath."
                                                     }
                                                 }
@@ -2720,12 +2720,12 @@
                                             {
                                                 "name": "alarms_1",
                                                 "single_nested": {
-                                                    "computed_optional_required": "optional",
+                                                    "computed_optional_required": "computed_optional",
                                                     "attributes": [
                                                         {
                                                             "name": "exclude",
                                                             "list": {
-                                                                "computed_optional_required": "optional",
+                                                                "computed_optional_required": "computed_optional",
                                                                 "element_type": {
                                                                     "string": {}
                                                                 },
@@ -2735,7 +2735,7 @@
                                                         {
                                                             "name": "include",
                                                             "list": {
-                                                                "computed_optional_required": "optional",
+                                                                "computed_optional_required": "computed_optional",
                                                                 "element_type": {
                                                                     "string": {}
                                                                 },
@@ -2745,7 +2745,7 @@
                                                         {
                                                             "name": "namespaces",
                                                             "list": {
-                                                                "computed_optional_required": "optional",
+                                                                "computed_optional_required": "computed_optional",
                                                                 "element_type": {
                                                                     "string": {}
                                                                 },
@@ -2759,13 +2759,13 @@
                                             {
                                                 "name": "query",
                                                 "list_nested": {
-                                                    "computed_optional_required": "optional",
+                                                    "computed_optional_required": "computed_optional",
                                                     "nested_object": {
                                                         "attributes": [
                                                             {
                                                                 "name": "fields",
                                                                 "list": {
-                                                                    "computed_optional_required": "optional",
+                                                                    "computed_optional_required": "computed_optional",
                                                                     "element_type": {
                                                                         "string": {}
                                                                     },
@@ -2775,7 +2775,7 @@
                                                             {
                                                                 "name": "include_timestamps",
                                                                 "bool": {
-                                                                    "computed_optional_required": "optional",
+                                                                    "computed_optional_required": "computed_optional",
                                                                     "description": "Include the export timestamp in the published message."
                                                                 }
                                                             },
@@ -2804,21 +2804,21 @@
                                                             {
                                                                 "name": "path",
                                                                 "string": {
-                                                                    "computed_optional_required": "optional",
+                                                                    "computed_optional_required": "computed_optional",
                                                                     "description": "The EDB path to export, in the format '.node.srl.interface'.\nShould NOT include the namespace element."
                                                                 }
                                                             },
                                                             {
                                                                 "name": "period",
                                                                 "int64": {
-                                                                    "computed_optional_required": "optional",
+                                                                    "computed_optional_required": "computed_optional",
                                                                     "description": "Export period in seconds. Applicable if mode is set to 'periodic' or 'both'."
                                                                 }
                                                             },
                                                             {
                                                                 "name": "where",
                                                                 "string": {
-                                                                    "computed_optional_required": "optional",
+                                                                    "computed_optional_required": "computed_optional",
                                                                     "description": "A where clause to use for the query, e.g. 'oper-state = down'. You can omit enclosing parentheses."
                                                                 }
                                                             }
@@ -3041,7 +3041,7 @@
                                 {
                                     "name": "credentials_secret_name",
                                     "string": {
-                                        "computed_optional_required": "optional",
+                                        "computed_optional_required": "computed_optional",
                                         "description": "NATS Credentials. A secret name with a 'username' and 'password' keys."
                                     }
                                 },
@@ -3092,38 +3092,38 @@
                                 {
                                     "name": "tls",
                                     "single_nested": {
-                                        "computed_optional_required": "optional",
+                                        "computed_optional_required": "computed_optional",
                                         "attributes": [
                                             {
                                                 "name": "from_files",
                                                 "single_nested": {
-                                                    "computed_optional_required": "optional",
+                                                    "computed_optional_required": "computed_optional",
                                                     "attributes": [
                                                         {
                                                             "name": "ca_file",
                                                             "string": {
-                                                                "computed_optional_required": "optional",
+                                                                "computed_optional_required": "computed_optional",
                                                                 "description": "Path to a certificate authority file."
                                                             }
                                                         },
                                                         {
                                                             "name": "cert_file",
                                                             "string": {
-                                                                "computed_optional_required": "optional",
+                                                                "computed_optional_required": "computed_optional",
                                                                 "description": "The client certificate file location."
                                                             }
                                                         },
                                                         {
                                                             "name": "key_file",
                                                             "string": {
-                                                                "computed_optional_required": "optional",
+                                                                "computed_optional_required": "computed_optional",
                                                                 "description": "The client private key location."
                                                             }
                                                         },
                                                         {
                                                             "name": "skip_verify",
                                                             "bool": {
-                                                                "computed_optional_required": "optional",
+                                                                "computed_optional_required": "computed_optional",
                                                                 "description": "If true the client will not verify the server's certificate."
                                                             }
                                                         }
@@ -3134,14 +3134,14 @@
                                             {
                                                 "name": "from_secret",
                                                 "string": {
-                                                    "computed_optional_required": "optional",
+                                                    "computed_optional_required": "computed_optional",
                                                     "description": "Secret containing a `tls.crt`, a `tls.key` and a `ca.crt` keys.\nBoth `tls.crt` and `tls.key` must be present.\nIf `ca.crt` is not present and `.trustBundle` is not set\nthe remote server certificate is not verified."
                                                 }
                                             },
                                             {
                                                 "name": "trust_bundle",
                                                 "string": {
-                                                    "computed_optional_required": "optional",
+                                                    "computed_optional_required": "computed_optional",
                                                     "description": "ConfigMap containing a set of trust bundles (key `trust-bundle.pem`) used to\nverify the remote server certificates."
                                                 }
                                             }
@@ -3384,7 +3384,7 @@
                                 {
                                     "name": "description",
                                     "string": {
-                                        "computed_optional_required": "optional",
+                                        "computed_optional_required": "computed_optional",
                                         "description": "A short description of the export rules."
                                     }
                                 },
@@ -3404,21 +3404,21 @@
                                                 {
                                                     "name": "subject",
                                                     "string": {
-                                                        "computed_optional_required": "optional",
+                                                        "computed_optional_required": "computed_optional",
                                                         "description": "NATS or Jetstream subject."
                                                     }
                                                 },
                                                 {
                                                     "name": "subject_from_js_path",
                                                     "bool": {
-                                                        "computed_optional_required": "optional",
+                                                        "computed_optional_required": "computed_optional",
                                                         "description": "If true, the subject name is based on the received JsPath."
                                                     }
                                                 },
                                                 {
                                                     "name": "subject_prefix",
                                                     "string": {
-                                                        "computed_optional_required": "optional",
+                                                        "computed_optional_required": "computed_optional",
                                                         "description": "A prefix to be appended to the subject in case it's based on the received JsPath."
                                                     }
                                                 }
@@ -3445,12 +3445,12 @@
                                             {
                                                 "name": "alarms_1",
                                                 "single_nested": {
-                                                    "computed_optional_required": "optional",
+                                                    "computed_optional_required": "computed_optional",
                                                     "attributes": [
                                                         {
                                                             "name": "exclude",
                                                             "list": {
-                                                                "computed_optional_required": "optional",
+                                                                "computed_optional_required": "computed_optional",
                                                                 "element_type": {
                                                                     "string": {}
                                                                 },
@@ -3460,7 +3460,7 @@
                                                         {
                                                             "name": "include",
                                                             "list": {
-                                                                "computed_optional_required": "optional",
+                                                                "computed_optional_required": "computed_optional",
                                                                 "element_type": {
                                                                     "string": {}
                                                                 },
@@ -3474,13 +3474,13 @@
                                             {
                                                 "name": "query",
                                                 "list_nested": {
-                                                    "computed_optional_required": "optional",
+                                                    "computed_optional_required": "computed_optional",
                                                     "nested_object": {
                                                         "attributes": [
                                                             {
                                                                 "name": "fields",
                                                                 "list": {
-                                                                    "computed_optional_required": "optional",
+                                                                    "computed_optional_required": "computed_optional",
                                                                     "element_type": {
                                                                         "string": {}
                                                                     },
@@ -3490,7 +3490,7 @@
                                                             {
                                                                 "name": "include_timestamps",
                                                                 "bool": {
-                                                                    "computed_optional_required": "optional",
+                                                                    "computed_optional_required": "computed_optional",
                                                                     "description": "Include the export timestamp in the published message."
                                                                 }
                                                             },
@@ -3519,21 +3519,21 @@
                                                             {
                                                                 "name": "path",
                                                                 "string": {
-                                                                    "computed_optional_required": "optional",
+                                                                    "computed_optional_required": "computed_optional",
                                                                     "description": "The EDB path to export, in the format '.node.srl.interface'.\nShould NOT include the namespace element."
                                                                 }
                                                             },
                                                             {
                                                                 "name": "period",
                                                                 "int64": {
-                                                                    "computed_optional_required": "optional",
+                                                                    "computed_optional_required": "computed_optional",
                                                                     "description": "Export period in seconds. Applicable if mode is set to 'periodic' or 'both'."
                                                                 }
                                                             },
                                                             {
                                                                 "name": "where",
                                                                 "string": {
-                                                                    "computed_optional_required": "optional",
+                                                                    "computed_optional_required": "computed_optional",
                                                                     "description": "A where clause to use for the query, e.g. 'oper-state = down'. You can omit enclosing parentheses."
                                                                 }
                                                             }
@@ -3760,7 +3760,7 @@
                                 {
                                     "name": "credentials_secret_name",
                                     "string": {
-                                        "computed_optional_required": "optional",
+                                        "computed_optional_required": "computed_optional",
                                         "description": "NATS Credentials. A secret name with a 'username' and 'password' keys."
                                     }
                                 },
@@ -3811,38 +3811,38 @@
                                 {
                                     "name": "tls",
                                     "single_nested": {
-                                        "computed_optional_required": "optional",
+                                        "computed_optional_required": "computed_optional",
                                         "attributes": [
                                             {
                                                 "name": "from_files",
                                                 "single_nested": {
-                                                    "computed_optional_required": "optional",
+                                                    "computed_optional_required": "computed_optional",
                                                     "attributes": [
                                                         {
                                                             "name": "ca_file",
                                                             "string": {
-                                                                "computed_optional_required": "optional",
+                                                                "computed_optional_required": "computed_optional",
                                                                 "description": "Path to a certificate authority file."
                                                             }
                                                         },
                                                         {
                                                             "name": "cert_file",
                                                             "string": {
-                                                                "computed_optional_required": "optional",
+                                                                "computed_optional_required": "computed_optional",
                                                                 "description": "The client certificate file location."
                                                             }
                                                         },
                                                         {
                                                             "name": "key_file",
                                                             "string": {
-                                                                "computed_optional_required": "optional",
+                                                                "computed_optional_required": "computed_optional",
                                                                 "description": "The client private key location."
                                                             }
                                                         },
                                                         {
                                                             "name": "skip_verify",
                                                             "bool": {
-                                                                "computed_optional_required": "optional",
+                                                                "computed_optional_required": "computed_optional",
                                                                 "description": "If true the client will not verify the server's certificate."
                                                             }
                                                         }
@@ -3853,14 +3853,14 @@
                                             {
                                                 "name": "from_secret",
                                                 "string": {
-                                                    "computed_optional_required": "optional",
+                                                    "computed_optional_required": "computed_optional",
                                                     "description": "Secret containing a `tls.crt`, a `tls.key` and a `ca.crt` keys.\nBoth `tls.crt` and `tls.key` must be present.\nIf `ca.crt` is not present and `.trustBundle` is not set\nthe remote server certificate is not verified."
                                                 }
                                             },
                                             {
                                                 "name": "trust_bundle",
                                                 "string": {
-                                                    "computed_optional_required": "optional",
+                                                    "computed_optional_required": "computed_optional",
                                                     "description": "ConfigMap containing a set of trust bundles (key `trust-bundle.pem`) used to\nverify the remote server certificates."
                                                 }
                                             }

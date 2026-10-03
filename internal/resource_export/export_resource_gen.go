@@ -127,6 +127,7 @@ func ExportResourceSchema(ctx context.Context) schema.Schema {
 				Attributes: map[string]schema.Attribute{
 					"description": schema.StringAttribute{
 						Optional:            true,
+						Computed:            true,
 						Description:         "A short description of the export rules.",
 						MarkdownDescription: "A short description of the export rules.",
 					},
@@ -140,16 +141,19 @@ func ExportResourceSchema(ctx context.Context) schema.Schema {
 								},
 								"subject": schema.StringAttribute{
 									Optional:            true,
+									Computed:            true,
 									Description:         "NATS or Jetstream subject.",
 									MarkdownDescription: "NATS or Jetstream subject.",
 								},
 								"subject_from_js_path": schema.BoolAttribute{
 									Optional:            true,
+									Computed:            true,
 									Description:         "If true, the subject name is based on the received JsPath.",
 									MarkdownDescription: "If true, the subject name is based on the received JsPath.",
 								},
 								"subject_prefix": schema.StringAttribute{
 									Optional:            true,
+									Computed:            true,
 									Description:         "A prefix to be appended to the subject in case it's based on the received JsPath.",
 									MarkdownDescription: "A prefix to be appended to the subject in case it's based on the received JsPath.",
 								},
@@ -178,12 +182,14 @@ func ExportResourceSchema(ctx context.Context) schema.Schema {
 									"exclude": schema.ListAttribute{
 										ElementType:         types.StringType,
 										Optional:            true,
+										Computed:            true,
 										Description:         "List of Alarm types to exclude.",
 										MarkdownDescription: "List of Alarm types to exclude.",
 									},
 									"include": schema.ListAttribute{
 										ElementType:         types.StringType,
 										Optional:            true,
+										Computed:            true,
 										Description:         "List of Alarm types to include. Set it to '*' for all.",
 										MarkdownDescription: "List of Alarm types to include. Set it to '*' for all.",
 									},
@@ -194,6 +200,7 @@ func ExportResourceSchema(ctx context.Context) schema.Schema {
 									},
 								},
 								Optional:            true,
+								Computed:            true,
 								Description:         "Defines Alarms as export source",
 								MarkdownDescription: "Defines Alarms as export source",
 							},
@@ -203,11 +210,13 @@ func ExportResourceSchema(ctx context.Context) schema.Schema {
 										"fields": schema.ListAttribute{
 											ElementType:         types.StringType,
 											Optional:            true,
+											Computed:            true,
 											Description:         "Fields to export from the EDB table set in `spec.query.path`.\nExports all fields if not specified.",
 											MarkdownDescription: "Fields to export from the EDB table set in `spec.query.path`.\nExports all fields if not specified.",
 										},
 										"include_timestamps": schema.BoolAttribute{
 											Optional:            true,
+											Computed:            true,
 											Description:         "Include the export timestamp in the published message.",
 											MarkdownDescription: "Include the export timestamp in the published message.",
 										},
@@ -227,16 +236,19 @@ func ExportResourceSchema(ctx context.Context) schema.Schema {
 										},
 										"path": schema.StringAttribute{
 											Optional:            true,
+											Computed:            true,
 											Description:         "The EDB path to export, in the format '.node.srl.interface'.\nShould NOT include the namespace element.",
 											MarkdownDescription: "The EDB path to export, in the format '.node.srl.interface'.\nShould NOT include the namespace element.",
 										},
 										"period": schema.Int64Attribute{
 											Optional:            true,
+											Computed:            true,
 											Description:         "Export period in seconds. Applicable if mode is set to 'periodic' or 'both'.",
 											MarkdownDescription: "Export period in seconds. Applicable if mode is set to 'periodic' or 'both'.",
 										},
 										"where": schema.StringAttribute{
 											Optional:            true,
+											Computed:            true,
 											Description:         "A where clause to use for the query, e.g. 'oper-state = down'. You can omit enclosing parentheses.",
 											MarkdownDescription: "A where clause to use for the query, e.g. 'oper-state = down'. You can omit enclosing parentheses.",
 										},
@@ -248,6 +260,7 @@ func ExportResourceSchema(ctx context.Context) schema.Schema {
 									},
 								},
 								Optional:            true,
+								Computed:            true,
 								Description:         "Defines a custom query as export source",
 								MarkdownDescription: "Defines a custom query as export source",
 							},

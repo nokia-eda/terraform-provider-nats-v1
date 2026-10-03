@@ -97,27 +97,27 @@ func ClusterPublisherDataSourceSchema(ctx context.Context) schema.Schema {
 			"spec": schema.SingleNestedAttribute{
 				Attributes: map[string]schema.Attribute{
 					"address": schema.StringAttribute{
-						Optional:            true,
+						Computed:            true,
 						Description:         "Comma-separated NATS or Jetstream cluster addresses",
 						MarkdownDescription: "Comma-separated NATS or Jetstream cluster addresses",
 					},
 					"client_name": schema.StringAttribute{
-						Optional:            true,
+						Computed:            true,
 						Description:         "NATS client name.",
 						MarkdownDescription: "NATS client name.",
 					},
 					"credentials_secret_name": schema.StringAttribute{
-						Optional:            true,
+						Computed:            true,
 						Description:         "NATS Credentials. A secret name with a 'username' and 'password' keys.",
 						MarkdownDescription: "NATS Credentials. A secret name with a 'username' and 'password' keys.",
 					},
 					"max_pending_acks": schema.Int64Attribute{
-						Optional:            true,
+						Computed:            true,
 						Description:         "The maximum outstanding async publishes that can be inflight at one time",
 						MarkdownDescription: "The maximum outstanding async publishes that can be inflight at one time",
 					},
 					"max_wait": schema.Int64Attribute{
-						Optional:            true,
+						Computed:            true,
 						Description:         "The maximum time (in seconds) a sync publisher waits for an acknowledgment.",
 						MarkdownDescription: "The maximum time (in seconds) a sync publisher waits for an acknowledgment.",
 					},
@@ -126,22 +126,22 @@ func ClusterPublisherDataSourceSchema(ctx context.Context) schema.Schema {
 							"from_files": schema.SingleNestedAttribute{
 								Attributes: map[string]schema.Attribute{
 									"ca_file": schema.StringAttribute{
-										Optional:            true,
+										Computed:            true,
 										Description:         "Path to a certificate authority file.",
 										MarkdownDescription: "Path to a certificate authority file.",
 									},
 									"cert_file": schema.StringAttribute{
-										Optional:            true,
+										Computed:            true,
 										Description:         "The client certificate file location.",
 										MarkdownDescription: "The client certificate file location.",
 									},
 									"key_file": schema.StringAttribute{
-										Optional:            true,
+										Computed:            true,
 										Description:         "The client private key location.",
 										MarkdownDescription: "The client private key location.",
 									},
 									"skip_verify": schema.BoolAttribute{
-										Optional:            true,
+										Computed:            true,
 										Description:         "If true the client will not verify the server's certificate.",
 										MarkdownDescription: "If true the client will not verify the server's certificate.",
 									},
@@ -151,17 +151,17 @@ func ClusterPublisherDataSourceSchema(ctx context.Context) schema.Schema {
 										AttrTypes: FromFilesValue{}.AttributeTypes(ctx),
 									},
 								},
-								Optional:            true,
+								Computed:            true,
 								Description:         "Certificates files.",
 								MarkdownDescription: "Certificates files.",
 							},
 							"from_secret": schema.StringAttribute{
-								Optional:            true,
+								Computed:            true,
 								Description:         "Secret containing a `tls.crt`, a `tls.key` and a `ca.crt` keys.\nBoth `tls.crt` and `tls.key` must be present.\nIf `ca.crt` is not present and `.trustBundle` is not set\nthe remote server certificate is not verified.",
 								MarkdownDescription: "Secret containing a `tls.crt`, a `tls.key` and a `ca.crt` keys.\nBoth `tls.crt` and `tls.key` must be present.\nIf `ca.crt` is not present and `.trustBundle` is not set\nthe remote server certificate is not verified.",
 							},
 							"trust_bundle": schema.StringAttribute{
-								Optional:            true,
+								Computed:            true,
 								Description:         "ConfigMap containing a set of trust bundles (key `trust-bundle.pem`) used to\nverify the remote server certificates.",
 								MarkdownDescription: "ConfigMap containing a set of trust bundles (key `trust-bundle.pem`) used to\nverify the remote server certificates.",
 							},
@@ -171,12 +171,12 @@ func ClusterPublisherDataSourceSchema(ctx context.Context) schema.Schema {
 								AttrTypes: TlsValue{}.AttributeTypes(ctx),
 							},
 						},
-						Optional:            true,
+						Computed:            true,
 						Description:         "NATS client TLS configuration.",
 						MarkdownDescription: "NATS client TLS configuration.",
 					},
 					"type": schema.StringAttribute{
-						Optional:            true,
+						Computed:            true,
 						Description:         "The NATS cluster type: NATS or Jetstream",
 						MarkdownDescription: "The NATS cluster type: NATS or Jetstream",
 					},
@@ -186,7 +186,7 @@ func ClusterPublisherDataSourceSchema(ctx context.Context) schema.Schema {
 						AttrTypes: SpecValue{}.AttributeTypes(ctx),
 					},
 				},
-				Optional:            true,
+				Computed:            true,
 				Description:         "ClusterPublisherSpec defines the desired state of ClusterPublisher",
 				MarkdownDescription: "ClusterPublisherSpec defines the desired state of ClusterPublisher",
 			},

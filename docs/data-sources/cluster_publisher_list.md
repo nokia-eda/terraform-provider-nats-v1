@@ -31,10 +31,6 @@ description: |-
 <a id="nestedatt--items"></a>
 ### Nested Schema for `items`
 
-Optional:
-
-- `spec` (Attributes) ClusterPublisherSpec defines the desired state of ClusterPublisher (see [below for nested schema](#nestedatt--items--spec))
-
 Read-Only:
 
 - `alarms` (Attributes) (see [below for nested schema](#nestedatt--items--alarms))
@@ -42,46 +38,8 @@ Read-Only:
 - `deviations` (Attributes) (see [below for nested schema](#nestedatt--items--deviations))
 - `kind` (String)
 - `metadata` (Attributes) (see [below for nested schema](#nestedatt--items--metadata))
+- `spec` (Attributes) ClusterPublisherSpec defines the desired state of ClusterPublisher (see [below for nested schema](#nestedatt--items--spec))
 - `status` (Attributes) ClusterPublisherStatus defines the observed state of ClusterPublisher. (see [below for nested schema](#nestedatt--items--status))
-
-<a id="nestedatt--items--spec"></a>
-### Nested Schema for `items.spec`
-
-Optional:
-
-- `address` (String) Comma-separated NATS or Jetstream cluster addresses
-- `client_name` (String) NATS client name.
-- `credentials_secret_name` (String) NATS Credentials. A secret name with a 'username' and 'password' keys.
-- `max_pending_acks` (Number) The maximum outstanding async publishes that can be inflight at one time
-- `max_wait` (Number) The maximum time (in seconds) a sync publisher waits for an acknowledgment.
-- `tls` (Attributes) NATS client TLS configuration. (see [below for nested schema](#nestedatt--items--spec--tls))
-- `type` (String) The NATS cluster type: NATS or Jetstream
-
-<a id="nestedatt--items--spec--tls"></a>
-### Nested Schema for `items.spec.tls`
-
-Optional:
-
-- `from_files` (Attributes) Certificates files. (see [below for nested schema](#nestedatt--items--spec--tls--from_files))
-- `from_secret` (String) Secret containing a `tls.crt`, a `tls.key` and a `ca.crt` keys.
-Both `tls.crt` and `tls.key` must be present.
-If `ca.crt` is not present and `.trustBundle` is not set
-the remote server certificate is not verified.
-- `trust_bundle` (String) ConfigMap containing a set of trust bundles (key `trust-bundle.pem`) used to
-verify the remote server certificates.
-
-<a id="nestedatt--items--spec--tls--from_files"></a>
-### Nested Schema for `items.spec.tls.from_files`
-
-Optional:
-
-- `ca_file` (String) Path to a certificate authority file.
-- `cert_file` (String) The client certificate file location.
-- `key_file` (String) The client private key location.
-- `skip_verify` (Boolean) If true the client will not verify the server's certificate.
-
-
-
 
 <a id="nestedatt--items--alarms"></a>
 ### Nested Schema for `items.alarms`
@@ -111,6 +69,45 @@ Read-Only:
 - `labels` (Map of String)
 - `name` (String)
 - `namespace` (String)
+
+
+<a id="nestedatt--items--spec"></a>
+### Nested Schema for `items.spec`
+
+Read-Only:
+
+- `address` (String) Comma-separated NATS or Jetstream cluster addresses
+- `client_name` (String) NATS client name.
+- `credentials_secret_name` (String) NATS Credentials. A secret name with a 'username' and 'password' keys.
+- `max_pending_acks` (Number) The maximum outstanding async publishes that can be inflight at one time
+- `max_wait` (Number) The maximum time (in seconds) a sync publisher waits for an acknowledgment.
+- `tls` (Attributes) NATS client TLS configuration. (see [below for nested schema](#nestedatt--items--spec--tls))
+- `type` (String) The NATS cluster type: NATS or Jetstream
+
+<a id="nestedatt--items--spec--tls"></a>
+### Nested Schema for `items.spec.tls`
+
+Read-Only:
+
+- `from_files` (Attributes) Certificates files. (see [below for nested schema](#nestedatt--items--spec--tls--from_files))
+- `from_secret` (String) Secret containing a `tls.crt`, a `tls.key` and a `ca.crt` keys.
+Both `tls.crt` and `tls.key` must be present.
+If `ca.crt` is not present and `.trustBundle` is not set
+the remote server certificate is not verified.
+- `trust_bundle` (String) ConfigMap containing a set of trust bundles (key `trust-bundle.pem`) used to
+verify the remote server certificates.
+
+<a id="nestedatt--items--spec--tls--from_files"></a>
+### Nested Schema for `items.spec.tls.from_files`
+
+Read-Only:
+
+- `ca_file` (String) Path to a certificate authority file.
+- `cert_file` (String) The client certificate file location.
+- `key_file` (String) The client private key location.
+- `skip_verify` (Boolean) If true the client will not verify the server's certificate.
+
+
 
 
 <a id="nestedatt--items--status"></a>

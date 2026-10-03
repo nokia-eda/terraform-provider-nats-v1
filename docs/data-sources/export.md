@@ -23,7 +23,6 @@ description: |-
 ### Optional
 
 - `hash` (String) resource content will be returned as it was at the time of this git hash
-- `spec` (Attributes) ExportSpec defines the desired state of Export (see [below for nested schema](#nestedatt--spec))
 
 ### Read-Only
 
@@ -32,62 +31,8 @@ description: |-
 - `deviations` (Attributes) (see [below for nested schema](#nestedatt--deviations))
 - `kind` (String)
 - `metadata` (Attributes) (see [below for nested schema](#nestedatt--metadata))
+- `spec` (Attributes) ExportSpec defines the desired state of Export (see [below for nested schema](#nestedatt--spec))
 - `status` (Attributes) ExportStatus defines the observed state of Export. (see [below for nested schema](#nestedatt--status))
-
-<a id="nestedatt--spec"></a>
-### Nested Schema for `spec`
-
-Optional:
-
-- `description` (String) A short description of the export rules.
-- `destinations` (Attributes List) List of NATS cluster destination where EDB tables must be exported. (see [below for nested schema](#nestedatt--spec--destinations))
-- `enabled` (Boolean) Specifies if the Export rules are enabled or not.
-- `exports` (Attributes) Define data sources to be exported to a NATS cluster. (see [below for nested schema](#nestedatt--spec--exports))
-
-<a id="nestedatt--spec--destinations"></a>
-### Nested Schema for `spec.destinations`
-
-Optional:
-
-- `name` (String) Publisher name.
-- `subject` (String) NATS or Jetstream subject.
-- `subject_from_js_path` (Boolean) If true, the subject name is based on the received JsPath.
-- `subject_prefix` (String) A prefix to be appended to the subject in case it's based on the received JsPath.
-
-
-<a id="nestedatt--spec--exports"></a>
-### Nested Schema for `spec.exports`
-
-Optional:
-
-- `alarms` (Attributes) Defines Alarms as export source (see [below for nested schema](#nestedatt--spec--exports--alarms))
-- `query` (Attributes List) Defines a custom query as export source (see [below for nested schema](#nestedatt--spec--exports--query))
-
-<a id="nestedatt--spec--exports--alarms"></a>
-### Nested Schema for `spec.exports.alarms`
-
-Optional:
-
-- `exclude` (List of String) List of Alarm types to exclude.
-- `include` (List of String) List of Alarm types to include. Set it to '*' for all.
-
-
-<a id="nestedatt--spec--exports--query"></a>
-### Nested Schema for `spec.exports.query`
-
-Optional:
-
-- `fields` (List of String) Fields to export from the EDB table set in `spec.query.path`.
-Exports all fields if not specified.
-- `include_timestamps` (Boolean) Include the export timestamp in the published message.
-- `mode` (String) Export mode.
-- `path` (String) The EDB path to export, in the format '.node.srl.interface'.
-Should NOT include the namespace element.
-- `period` (Number) Export period in seconds. Applicable if mode is set to 'periodic' or 'both'.
-- `where` (String) A where clause to use for the query, e.g. 'oper-state = down'. You can omit enclosing parentheses.
-
-
-
 
 <a id="nestedatt--alarms"></a>
 ### Nested Schema for `alarms`
@@ -117,6 +62,61 @@ Read-Only:
 - `labels` (Map of String)
 - `name` (String)
 - `namespace` (String)
+
+
+<a id="nestedatt--spec"></a>
+### Nested Schema for `spec`
+
+Read-Only:
+
+- `description` (String) A short description of the export rules.
+- `destinations` (Attributes List) List of NATS cluster destination where EDB tables must be exported. (see [below for nested schema](#nestedatt--spec--destinations))
+- `enabled` (Boolean) Specifies if the Export rules are enabled or not.
+- `exports` (Attributes) Define data sources to be exported to a NATS cluster. (see [below for nested schema](#nestedatt--spec--exports))
+
+<a id="nestedatt--spec--destinations"></a>
+### Nested Schema for `spec.destinations`
+
+Read-Only:
+
+- `name` (String) Publisher name.
+- `subject` (String) NATS or Jetstream subject.
+- `subject_from_js_path` (Boolean) If true, the subject name is based on the received JsPath.
+- `subject_prefix` (String) A prefix to be appended to the subject in case it's based on the received JsPath.
+
+
+<a id="nestedatt--spec--exports"></a>
+### Nested Schema for `spec.exports`
+
+Read-Only:
+
+- `alarms` (Attributes) Defines Alarms as export source (see [below for nested schema](#nestedatt--spec--exports--alarms))
+- `query` (Attributes List) Defines a custom query as export source (see [below for nested schema](#nestedatt--spec--exports--query))
+
+<a id="nestedatt--spec--exports--alarms"></a>
+### Nested Schema for `spec.exports.alarms`
+
+Read-Only:
+
+- `exclude` (List of String) List of Alarm types to exclude.
+- `include` (List of String) List of Alarm types to include. Set it to '*' for all.
+
+
+<a id="nestedatt--spec--exports--query"></a>
+### Nested Schema for `spec.exports.query`
+
+Read-Only:
+
+- `fields` (List of String) Fields to export from the EDB table set in `spec.query.path`.
+Exports all fields if not specified.
+- `include_timestamps` (Boolean) Include the export timestamp in the published message.
+- `mode` (String) Export mode.
+- `path` (String) The EDB path to export, in the format '.node.srl.interface'.
+Should NOT include the namespace element.
+- `period` (Number) Export period in seconds. Applicable if mode is set to 'periodic' or 'both'.
+- `where` (String) A where clause to use for the query, e.g. 'oper-state = down'. You can omit enclosing parentheses.
+
+
 
 
 <a id="nestedatt--status"></a>
